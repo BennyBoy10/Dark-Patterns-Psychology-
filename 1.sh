@@ -87,5 +87,3 @@ echo -e "${GREEN}Dark Patterns & Psychology backup completed successfully!${RESE
 echo ""
 
 
-
-
